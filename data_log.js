@@ -6,6 +6,7 @@ const Chocolate_Mint = "Chocolate Mint";
 const Broccoli = "Broccoli";
 const Carrot = "Carrot";
 const Blackberry = "Blackberry";
+const Garlic = "Garlic";
 
 /*
 window.gardenData2 = [
@@ -44,12 +45,12 @@ window.gardenData2 = [
                3, 4, 5, 
                6, 7, 8],
         // max of 24 cells
-        cell: [0, 1, 2, 3, 4, 5, 6, 
-               7, 8, 9, 10, 11, 
-               12, 13, 14, 15, 16, 17, 18, 
-               19, 20, 21, 22, 23],
+        cell: [Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, 
+               Garlic, 8, 9, 10, Garlic, 
+               Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, 
+               Garlic, Garlic, Garlic, Garlic, Garlic],
         // for the notes, include when stuff was planted or anything that might be useful in the future.
-        notes: ""
+        notes: "Garlic was planted on 12/5/2026."
     },
     {
         plot: 4,
