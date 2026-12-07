@@ -8,7 +8,7 @@ const Carrot = "Carrot";
 const Blackberry = "Blackberry";
 const Garlic = "Garlic";
 
-/*
+
 window.gardenData2 = [
     {
         plot: 1,
@@ -80,8 +80,8 @@ window.gardenData2 = [
         notes: ""
     }
 ];
-*/
 
+/*
 window.gardenData = [
     {
         plot: 2,
@@ -554,7 +554,6 @@ window.gardenData = [
         harvest: "",
         removed: ""
     },
-/*
     {
         plot: #,
         location: "",
@@ -563,5 +562,5 @@ window.gardenData = [
         harvest: "",
         removed: "" / YYYYMMDD
     },
-*/
 ];
+*/

@@ -1,6 +1,6 @@
 // this is pulled from another file. edit with caution.
-var planted = window.gardenData;
-// var planted = window.gardenData2;
+// var planted = window.gardenData;
+var planted = window.gardenData2;
 var harvestable = window.harvestTable;
 const rootStyles = getComputedStyle(document.documentElement);
 const colorEmpty = rootStyles.getPropertyValue('--colorEmpty').trim();
