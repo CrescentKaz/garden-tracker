@@ -82,8 +82,8 @@ function showPlot1() {
     notesSection.style.display = "none";
     plotTitle.innerText = "Garden Plot 1";
     plotLogTitle.innerText = "Plot 1 Log";
-//    filterSwitchtrack();
-    sortingHat();
+    filterSwitchtrack();
+//    sortingHat();
     noteText();
     plantedColor();
 }
@@ -135,7 +135,6 @@ function showNotes() {
     noteText();
 }
 
-// this function is obsolete for gardenData2
 function filterSwitchtrack() {
     if (testing) {
         console.log("filter switchtrack triggered");
@@ -210,14 +209,14 @@ function noteText() {
     if (testing) {
         console.log("note text triggered");
     };
-    let pLen = pFilter.length;
+    let pLenSpot = pFilter[1].length;
+    let pLenCell = pFilter[3].length;
 //    pFilter = pFilter.sort((a, b) => a["planted"] - b["planted"]);
 //    pFilter = pFilter.sort((a, b) => a["location"] - b["location"]);
     text = "";
-    for (let i = 0; i < pLen; i++) {
-        if (pFilter[i]["removed"] !== "") {
-            text += "* " + pFilter[i]["item"] + " was removed on " + pFilter[i]["removed"] + " from p" + pFilter[i]["plot"] + pFilter[i]["location"] + 
-            ". \n \n";
+    for (let i = 0; i < pLenSpot; i++) {
+        if (pFilter[1][i] < 11) {
+            text += "* No item in Spot " + pFilter[1][i] + ". \n \n";
         } else {
             text += "* " + pFilter[i]["item"] + " was planted on " + pFilter[i]["planted"] + " in p" + pFilter[i]["plot"] + pFilter[i]["location"] + 
             ". \n --> Estimated harvest is " + pFilter[i]["harvest"] + ". \n \n";

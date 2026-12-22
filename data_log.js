@@ -18,7 +18,7 @@ window.gardenData2 = [
                Basil, Basil, Basil, 
                Basil, Basil, Basil],
         // all dates should be stored as YYYY-MM-DD
-        sDate: [0, NA, NA,
+        sDate: [2026-08-29, NA, NA,
                 NA, NA, NA,
                 NA, NA, NA],
         // max of 24 cells
@@ -30,9 +30,9 @@ window.gardenData2 = [
         cDate: [0, 1, 2, 3, 4, 5, 6, 
                7, 2024-12-28, 9, 10, 2024-09-21, 
                2024-09-21, 13, 14, 15, 16, 17, 18, 
-               19, 20, 21, 22, 23],
-        // for the notes, include when stuff was planted or anything that might be useful in the future.
-        notes: "Basil is wild grown from previous pots seeding the plot. Carrot was planted 20260328. Pumpkin was planted 20260829. "
+               19, 20, 2026-03-28, 22, 23],
+        // for the notes, include anything that might be useful in the future such as what plants were recently removed.
+        notes: "Basil is wild grown from previous pots seeding the plot."
     },
     {
         plot: 2,
