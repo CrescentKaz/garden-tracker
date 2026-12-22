@@ -82,7 +82,7 @@ function showPlot1() {
     notesSection.style.display = "none";
     plotTitle.innerText = "Garden Plot 1";
     plotLogTitle.innerText = "Plot 1 Log";
-    filterSwitchtrack();
+//    filterSwitchtrack();
     sortingHat();
     noteText();
     plantedColor();
@@ -135,6 +135,7 @@ function showNotes() {
     noteText();
 }
 
+// this function is obsolete for gardenData2
 function filterSwitchtrack() {
     if (testing) {
         console.log("filter switchtrack triggered");
@@ -170,6 +171,7 @@ function filterSwitchtrack() {
 
 // the sortingHat function is in charge of sorting the results by location name and removing duplicate entries.
 // the duplicate it removes is the one with the older planted date. 
+// this function is obsolete for gardenData2. gardenData would keep records of plant history, but gardenData2 does not. 
 function sortingHat() {
     pFSorted = pFilter;
     let pLen = pFilter.length;

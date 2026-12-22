@@ -1,4 +1,5 @@
 // this is the test file for the planted array 
+const NA = "N/A";
 const Pumpkin = "Pumpkin";
 const Basil = "Basil";
 const Parsley = "Parsley";
@@ -16,13 +17,22 @@ window.gardenData2 = [
         spot: [Pumpkin, Basil, Basil, 
                Basil, Basil, Basil, 
                Basil, Basil, Basil],
+        // all dates should be stored as YYYY-MM-DD
+        sDate: [0, NA, NA,
+                NA, NA, NA,
+                NA, NA, NA],
         // max of 24 cells
         cell: [0, 1, 2, 3, 4, 5, 6, 
                7, Parsley, 9, 10, Chocolate_Mint, 
                Chocolate_Mint, 13, 14, 15, 16, 17, 18, 
                19, 20, Carrot, 22, 23],
+        // all dates should be stored as YYYY-MM-DD
+        cDate: [0, 1, 2, 3, 4, 5, 6, 
+               7, 2024-12-28, 9, 10, 2024-09-21, 
+               2024-09-21, 13, 14, 15, 16, 17, 18, 
+               19, 20, 21, 22, 23],
         // for the notes, include when stuff was planted or anything that might be useful in the future.
-        notes: "Basil is wild grown from previous pots seeding the plot. Chocolate Mint was planted 20240921. Parsley was planted on 20241228. Carrot was planted 20260328. Pumpkin was planted 20260829. "
+        notes: "Basil is wild grown from previous pots seeding the plot. Carrot was planted 20260328. Pumpkin was planted 20260829. "
     },
     {
         plot: 2,
@@ -30,8 +40,17 @@ window.gardenData2 = [
         spot: [Broccoli, 1, Broccoli,
                Broccoli, 4, Broccoli,
                Broccoli, 7, Broccoli],
+        // all dates should be stored as YYYY-MM-DD
+        sDate: [0, 1, 2,
+                3, 4, 5,
+                6, 7, 8],
         // max of 24 cells
         cell: [0, 1, 2, 3, 4, 5, 6, 
+               7, 8, 9, 10, 11, 
+               12, 13, 14, 15, 16, 17, 18, 
+               19, 20, 21, 22, 23],
+        // all dates should be stored as YYYY-MM-DD
+        cDate: [0, 1, 2, 3, 4, 5, 6, 
                7, 8, 9, 10, 11, 
                12, 13, 14, 15, 16, 17, 18, 
                19, 20, 21, 22, 23],
@@ -44,11 +63,20 @@ window.gardenData2 = [
         spot: [0, Blackberry, 2, 
                3, 4, 5, 
                6, 7, 8],
+        // all dates should be stored as YYYY-MM-DD
+        sDate: [0, 1, 2,
+                3, 4, 5,
+                6, 7, 8],
         // max of 24 cells
         cell: [Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, 
                Garlic, 8, 9, 10, Garlic, 
                Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, Garlic, 
                Garlic, Garlic, Garlic, Garlic, Garlic],
+        // all dates should be stored as YYYY-MM-DD
+        cDate: [0, 1, 2, 3, 4, 5, 6, 
+               7, 8, 9, 10, 11, 
+               12, 13, 14, 15, 16, 17, 18, 
+               19, 20, 21, 22, 23],
         // for the notes, include when stuff was planted or anything that might be useful in the future.
         notes: "Garlic was planted on 12/5/2026."
     },
@@ -72,9 +100,9 @@ window.gardenData2 = [
     },
     {
         plot: "POTS",
-        // max of unknown pots on the south side of the Eureka
+        // max of unknown pots on the south side of the Eureka Lemon Tree
         south: [],
-        // max of unknown pots on the north side of the Eureka
+        // max of unknown pots on the north side of the Eureka Lemon Tree
         north: [],
         // for the notes, include when stuff was planted or anything that might be useful in the future.
         notes: ""
