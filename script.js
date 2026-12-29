@@ -209,6 +209,7 @@ function noteText() {
     if (testing) {
         console.log("note text triggered");
     };
+// notes are based off of the dates, not the items
     let pLenSpot = pFilter[1].length;
     let pLenCell = pFilter[3].length;
 //    pFilter = pFilter.sort((a, b) => a["planted"] - b["planted"]);
